@@ -1,82 +1,98 @@
 
-<!-- PROFILE HEADER -->
+<!-- ================= HEADER ================= -->
 
-<h1 align="center">Hi 👋, I'm Sravanam Thanveesh</h1>
+<h1 align="center">👋 Hi, I'm Sravanam Thanveesh</h1>
 
 <h3 align="center">
-  Aspiring Software Developer | AI/ML Enthusiast | Tech Explorer
+  <font color="#58A6FF">Aspiring Software Developer</font> |
+  <font color="#BC8CFF">AI/ML Enthusiast</font> |
+  <font color="#3FB950">Tech Explorer</font>
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;Exploring+Artificial+Intelligence;Learning+Full+Stack+Development;Passionate+About+Technology" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Building+My+Technical+Foundation;Exploring+AI+%26+Machine+Learning;Learning+Full+Stack+Development;Turning+Ideas+Into+Code" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Software%20Development-58A6FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Location-India-BC8CFF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Learning-3FB950?style=for-the-badge" />
 </p>
 
 ---
 
-## 👨‍💻 About Me
+<!-- ================= ABOUT ME ================= -->
 
-- 🎓 B.Tech Student in Computer Science and Engineering.
-- 💻 Aspiring Software Developer.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 🌐 Exploring Full Stack Development.
-- 📊 Interested in Data Science and Data Analytics.
-- ☁️ Exploring Cloud Computing and Software Engineering.
-- 📚 Continuously learning and improving my technical skills.
-- 🎯 Focused on building strong programming and problem-solving abilities.
+<h2>💫 About Me</h2>
 
----
+🎓 B.Tech Student in Computer Science and Engineering.
 
-## 🚀 Areas of Interest
+💻 Aspiring Software Developer passionate about technology.
 
-- Artificial Intelligence & Machine Learning
-- Full Stack Development
-- Data Science
-- Data Analytics
-- Cloud Computing
-- Software Engineering
+🤖 Interested in Artificial Intelligence and Machine Learning.
+
+🌐 Exploring Full Stack Development and modern web technologies.
+
+📊 Interested in Data Science and Data Analytics.
+
+☁️ Exploring Cloud Computing and Software Engineering.
+
+📚 Continuously learning, experimenting, and improving my technical skills.
+
+🎯 Focused on strengthening programming, problem-solving, and development skills.
 
 ---
 
-## 💻 Programming Languages
+<!-- ================= INTERESTS ================= -->
+
+<h2>🚀 Areas of Interest</h2>
+
+<p>
+  <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-8A2BE2?style=for-the-badge&logo=artificial-intelligence&logoColor=white" />
+  <img src="https://img.shields.io/badge/Full%20Stack%20Development-0078D4?style=for-the-badge&logo=web&logoColor=white" />
+  <img src="https://img.shields.io/badge/Data%20Science-00A98F?style=for-the-badge&logo=databricks&logoColor=white" />
+  <img src="https://img.shields.io/badge/Data%20Analytics-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Cloud%20Computing-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Software%20Engineering-FF6F61?style=for-the-badge&logo=code&logoColor=white" />
+</p>
+
+---
+
+<!-- ================= LANGUAGES ================= -->
+
+<h2>💻 Programming Languages</h2>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,c,js" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,js&theme=dark" />
 </p>
 
-## 🛠️ Tools & Technologies
+---
+
+<!-- ================= TOOLS ================= -->
+
+<h2>🛠️ Tools & Technologies</h2>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
 </p>
 
 ---
 
-## 📊 GitHub Statistics
+<!-- ================= CURRENT FOCUS ================= -->
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thanveesh&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thanveesh&theme=tokyonight&hide_border=true" height="165" />
-</p>
+<h2>🌱 Currently Focusing On</h2>
 
----
-
-## 📈 Most Used Languages
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thanveesh&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+- Strengthening Data Structures and Algorithms.
+- Improving programming and problem-solving skills.
+- Learning AI/ML concepts and applications.
+- Exploring Full Stack Development.
+- Building practical technical knowledge through projects.
 
 ---
 
-## 🐍 Contribution Graph
+<!-- ================= CONNECT ================= -->
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/thanveesh/thanveesh/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-</p>
-
----
-
-## 🤝 Connect With Me
+<h2>🌐 Connect With Me</h2>
 
 <p align="center">
   <a href="https://github.com/thanveesh">
@@ -86,10 +102,10 @@
 
 ---
 
-<p align="center">
-  <b>✨ Learning | Building | Growing ✨</b>
-</p>
+<h3 align="center">
+  💡 Learn • Build • Innovate • Grow
+</h3>
 
 <p align="center">
-  Thanks for visiting my profile! Have a great day! 🚀
+  <i>Thanks for visiting my profile! Let's connect and grow together.</i> 🚀
 </p>
